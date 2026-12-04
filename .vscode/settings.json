@@ -1,0 +1,32 @@
+{
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 800,
+  "latex-workshop.latex.autoBuild.run": "onFileChange",
+  "latex-workshop.latex.autoBuild.interval": 1000,
+  "latex-workshop.latex.jobname": "Paul_Boissinot_Resume",
+  "latex-workshop.latex.outDir": "%DIR%",
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "Build Paul\u2019s resume",
+      "tools": [
+        "resume-build"
+      ]
+    }
+  ],
+  "latex-workshop.latex.tools": [
+    {
+      "name": "resume-build",
+      "command": "/bin/sh",
+      "args": [
+        "%DIR%/build.sh"
+      ]
+    }
+  ],
+  "latex-workshop.view.pdf.viewer": "tab",
+  "latex-workshop.latex.autoClean.run": "never",
+  "workbench.editorAssociations": {
+    "*.pdf": "latex-workshop-pdf-hook"
+  },
+  "latex-workshop.kpsewhich.path": "/Users/deve/Documents/Codex/texlive/bin/universal-darwin/kpsewhich",
+  "latex-workshop.synctex.path": "/Users/deve/Documents/Codex/texlive/bin/universal-darwin/synctex"
+}

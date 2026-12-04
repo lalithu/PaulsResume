@@ -11,9 +11,10 @@ if [ -z "$engine" ]; then
 fi
 mkdir -p build
 if [ -n "$engine" ]; then
-  "$engine" -interaction=nonstopmode -halt-on-error -jobname=Paul_Boissinot_Resume -output-directory=build main.tex
-  "$engine" -interaction=nonstopmode -halt-on-error -jobname=Paul_Boissinot_Resume -output-directory=build main.tex
+  "$engine" -interaction=nonstopmode -halt-on-error -synctex=1 -recorder -jobname=Paul_Boissinot_Resume -output-directory=build main.tex
+  "$engine" -interaction=nonstopmode -halt-on-error -synctex=1 -recorder -jobname=Paul_Boissinot_Resume -output-directory=build main.tex
   cp build/Paul_Boissinot_Resume.pdf Paul_Boissinot_Resume.pdf
+  cp build/Paul_Boissinot_Resume.synctex.gz Paul_Boissinot_Resume.synctex.gz
 elif command -v tectonic >/dev/null 2>&1; then
   tectonic --outdir build main.tex
   cp build/main.pdf Paul_Boissinot_Resume.pdf
